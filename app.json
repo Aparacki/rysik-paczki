@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "url": "rysik-1.6.apk",
-  "sha256": "a5a3c432ae31ea8cff4908d95fae7f51c1c6104edcb3ee0e16920e68e19c0684",
-  "notes": "Język angielski, poziomy i skarby, nowe głosy (Marek, Libby), powtórzenia w Przepisz, dokładniejsza ocena i suwak surowości, ocenianie prac seryjnie, zakładka Pismo, bez automatycznego czytania"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "url": "rysik-1.7.apk",
+  "sha256": "ceb2cac413df02de065369921cfccfcfad96d81a4f1682cdde85a141482c0163",
+  "notes": "Towarzysz z garderobą, wyzwania dnia i tygodnia, kryształki i sklepik, mapa przygody, rekordy i dyplomy"
 }
