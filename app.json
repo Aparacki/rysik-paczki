@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "url": "rysik-1.4.apk",
-  "sha256": "b87a6c2cd8a5d4fe2e25f78e3dc85b1a9d651c506434966a15a69619c9c3b38b",
-  "notes": "Nagrany lektor zamiast Iwony, przepisywanie obok wzoru, przycisk Od nowa, równa liniatura, działający suwak wysokości, automatyczne aktualizacje, ikona"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "url": "rysik-1.5.apk",
+  "sha256": "307ddea4dc798f18c2bb68cca71db108c0a4d0d8d9273c8332c5f04595be6fac",
+  "notes": "Nowa ocena 1–5★ z porównaniem kształtu liter, podpowiedzi dla słabszych liter, Twoja ocena prac i eksport do kalibracji, wybór wzoru liter, krótsze przytrzymanie ⚙️"
 }
