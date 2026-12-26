@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "url": "rysik-1.8.apk",
-  "sha256": "51c6210af84ec8f4d461c0baea0e7bef71dc3a0945458723bd5fa4171777456c",
-  "notes": "Osobne ścieżki polska i angielska na mapie, zwierzak wykluwa się szybciej, propozycje kuponów i wybór emoji z listy"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "url": "rysik-1.9.apk",
+  "sha256": "0854e2a2f618a64d5d025387833fd5339bede305daaa34ed9a18a65ae807f511",
+  "notes": "Import własnej czcionki do pisania (Strefa Rodzica → Pismo), usunięte warianty liter"
 }
