@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "url": "rysik-1.5.apk",
-  "sha256": "307ddea4dc798f18c2bb68cca71db108c0a4d0d8d9273c8332c5f04595be6fac",
-  "notes": "Nowa ocena 1–5★ z porównaniem kształtu liter, podpowiedzi dla słabszych liter, Twoja ocena prac i eksport do kalibracji, wybór wzoru liter, krótsze przytrzymanie ⚙️"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "url": "rysik-1.6.apk",
+  "sha256": "a5a3c432ae31ea8cff4908d95fae7f51c1c6104edcb3ee0e16920e68e19c0684",
+  "notes": "Język angielski, poziomy i skarby, nowe głosy (Marek, Libby), powtórzenia w Przepisz, dokładniejsza ocena i suwak surowości, ocenianie prac seryjnie, zakładka Pismo, bez automatycznego czytania"
 }

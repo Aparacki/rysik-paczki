@@ -2,26 +2,92 @@
   "format": 1,
   "packs": [
     {
+      "id": "animals",
+      "name": "Animals",
+      "emoji": "🐶",
+      "version": 1,
+      "url": "animals-v1.zip",
+      "sizeBytes": 161060,
+      "tasks": 16,
+      "description": "Zwierzęta po angielsku",
+      "contentHash": "ff3259a97ed72837"
+    },
+    {
+      "id": "colours",
+      "name": "Colours",
+      "emoji": "🎨",
+      "version": 1,
+      "url": "colours-v1.zip",
+      "sizeBytes": 169283,
+      "tasks": 16,
+      "description": "Kolory po angielsku",
+      "contentHash": "4bbb8529bd655d71"
+    },
+    {
+      "id": "family-and-me",
+      "name": "Family & me",
+      "emoji": "👨‍👩‍👧",
+      "version": 1,
+      "url": "family-and-me-v1.zip",
+      "sizeBytes": 156269,
+      "tasks": 16,
+      "description": "Rodzina i ja po angielsku",
+      "contentHash": "6f40bd7d545c3f78"
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "emoji": "🍎",
+      "version": 1,
+      "url": "food-v1.zip",
+      "sizeBytes": 179880,
+      "tasks": 17,
+      "description": "Jedzenie po angielsku",
+      "contentHash": "cc9bfeb94d6bcb72"
+    },
+    {
+      "id": "numbers-1-10",
+      "name": "Numbers 1-10",
+      "emoji": "🔢",
+      "version": 1,
+      "url": "numbers-1-10-v1.zip",
+      "sizeBytes": 166589,
+      "tasks": 16,
+      "description": "Liczby od 1 do 10 po angielsku",
+      "contentHash": "f7bd7a7e39aedcf7"
+    },
+    {
       "id": "smieszne-zdania",
       "name": "Śmieszne zdania",
       "emoji": "🤪",
-      "version": 1,
-      "url": "smieszne-zdania-v1.zip",
-      "sizeBytes": 382876,
+      "version": 2,
+      "url": "smieszne-zdania-v2.zip",
+      "sizeBytes": 294817,
       "tasks": 15,
       "description": "Zabawne zdania do pisania i czytania",
-      "contentHash": "73ca7dbf8ac1a911"
+      "contentHash": "f73e2087ea26a2d8"
+    },
+    {
+      "id": "toys-and-school",
+      "name": "Toys & school",
+      "emoji": "🧸",
+      "version": 1,
+      "url": "toys-and-school-v1.zip",
+      "sizeBytes": 170702,
+      "tasks": 17,
+      "description": "Zabawki i szkoła po angielsku",
+      "contentHash": "10a7865720970197"
     },
     {
       "id": "zwierzaki",
       "name": "O zwierzakach",
       "emoji": "🐾",
-      "version": 1,
-      "url": "zwierzaki-v1.zip",
-      "sizeBytes": 293081,
+      "version": 2,
+      "url": "zwierzaki-v2.zip",
+      "sizeBytes": 227671,
       "tasks": 15,
       "description": "Wyrazy i zdania o zwierzętach",
-      "contentHash": "a6ac26e085e5a29f"
+      "contentHash": "010feefa10343544"
     }
   ]
 }
