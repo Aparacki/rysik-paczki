@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "id": "smieszne-zdania",
+      "name": "Śmieszne zdania",
+      "emoji": "🤪",
+      "version": 1,
+      "url": "smieszne-zdania-v1.zip",
+      "sizeBytes": 382876,
+      "tasks": 15,
+      "description": "Zabawne zdania do pisania i czytania",
+      "contentHash": "73ca7dbf8ac1a911"
+    },
+    {
+      "id": "zwierzaki",
+      "name": "O zwierzakach",
+      "emoji": "🐾",
+      "version": 1,
+      "url": "zwierzaki-v1.zip",
+      "sizeBytes": 293081,
+      "tasks": 15,
+      "description": "Wyrazy i zdania o zwierzętach",
+      "contentHash": "a6ac26e085e5a29f"
+    }
+  ]
+}
