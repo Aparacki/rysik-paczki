@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "url": "rysik-1.7.apk",
-  "sha256": "ceb2cac413df02de065369921cfccfcfad96d81a4f1682cdde85a141482c0163",
-  "notes": "Towarzysz z garderobą, wyzwania dnia i tygodnia, kryształki i sklepik, mapa przygody, rekordy i dyplomy"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "url": "rysik-1.8.apk",
+  "sha256": "51c6210af84ec8f4d461c0baea0e7bef71dc3a0945458723bd5fa4171777456c",
+  "notes": "Osobne ścieżki polska i angielska na mapie, zwierzak wykluwa się szybciej, propozycje kuponów i wybór emoji z listy"
 }
