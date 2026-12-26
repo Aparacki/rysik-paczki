@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "url": "rysik-1.9.apk",
-  "sha256": "0854e2a2f618a64d5d025387833fd5339bede305daaa34ed9a18a65ae807f511",
-  "notes": "Import własnej czcionki do pisania (Strefa Rodzica → Pismo), usunięte warianty liter"
+  "versionCode": 11,
+  "versionName": "1.10",
+  "url": "rysik-1.10.apk",
+  "sha256": "b54cb4dacb61cc060ed9350578b9e974c52a4164c4ea04e1cdda4541ca1ac841",
+  "notes": "Głośniczki przy tekstach, opisy i podpowiedzi, strona Jak to działa, samouczek, Etapy; ukończalne wyspy i więcej zadań; gwiazdki za powtórki w kolejne dni; poprawiona ekonomia i wyzwania po angielsku"
 }
