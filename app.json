@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
-  "url": "rysik-1.17.apk",
-  "sha256": "611e805ecd4401630545fd7f1335a17eae6ea52739051131b0b2ed4d7f264f95",
-  "notes": "Kafel o nowej wersji na Starcie (poproś dorosłego)"
+  "versionCode": 19,
+  "versionName": "1.18",
+  "url": "rysik-1.18.apk",
+  "sha256": "c9f2f3db2720fae4250bff488ea20afcd0b784b5b8a62b7826a5cad7009f5b16",
+  "notes": "Towarzysz je sam dzięki zadaniom"
 }
