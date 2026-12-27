@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "url": "rysik-1.12.apk",
-  "sha256": "5a46c9f28e7fa0f6481e8ffb7db7061b9e6c289a495d445d3263ae90659e91cd",
-  "notes": "Poprawione łączenia wielkich liter i szkolne cyfry w czcionce Rysik Szkolny"
+  "versionCode": 14,
+  "versionName": "1.13",
+  "url": "rysik-1.13.apk",
+  "sha256": "4d3aeedfa9850f13edb56527ff7b92aadcb435120119d4054778530db66cdf7f",
+  "notes": "Matematyka: liczenie, dodawanie i odejmowanie do 10, dyktando liczb; prostsze ekrany z obrazkami; nowe małe s"
 }
