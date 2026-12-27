@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "url": "rysik-1.14.apk",
-  "sha256": "6e1d2e112c9937790b3337e398b748fb0f382ec9aa10f11345eeaee6c983eb65",
-  "notes": "Przełącznik Polski/English/Liczymy zawsze widoczny; krótsze łączenie W i szersze s"
+  "versionCode": 16,
+  "versionName": "1.15",
+  "url": "rysik-1.15.apk",
+  "sha256": "056e7eaf4bc13c17a514bebab2ed038633b876adec117b61d7ed85c2defb3b71",
+  "notes": "Mapa od razu pokazuje wyspy"
 }
