@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "url": "rysik-1.13.apk",
-  "sha256": "4d3aeedfa9850f13edb56527ff7b92aadcb435120119d4054778530db66cdf7f",
-  "notes": "Matematyka: liczenie, dodawanie i odejmowanie do 10, dyktando liczb; prostsze ekrany z obrazkami; nowe małe s"
+  "versionCode": 15,
+  "versionName": "1.14",
+  "url": "rysik-1.14.apk",
+  "sha256": "6e1d2e112c9937790b3337e398b748fb0f382ec9aa10f11345eeaee6c983eb65",
+  "notes": "Przełącznik Polski/English/Liczymy zawsze widoczny; krótsze łączenie W i szersze s"
 }
