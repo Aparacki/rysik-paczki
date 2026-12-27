@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "url": "rysik-1.11.apk",
-  "sha256": "21b4611e2c06e0071b7718e1da84be4609b05d49c3430ba7f3a64f3b19561a43",
-  "notes": "Nowa czcionka szkolna Rysik Szkolny (poprawione litery i łączenia), nowy, przyjaźniejszy lektor"
+  "versionCode": 13,
+  "versionName": "1.12",
+  "url": "rysik-1.12.apk",
+  "sha256": "5a46c9f28e7fa0f6481e8ffb7db7061b9e6c289a495d445d3263ae90659e91cd",
+  "notes": "Poprawione łączenia wielkich liter i szkolne cyfry w czcionce Rysik Szkolny"
 }
