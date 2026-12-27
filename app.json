@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
-  "url": "rysik-1.15.apk",
-  "sha256": "056e7eaf4bc13c17a514bebab2ed038633b876adec117b61d7ed85c2defb3b71",
-  "notes": "Mapa od razu pokazuje wyspy"
+  "versionCode": 17,
+  "versionName": "1.16",
+  "url": "rysik-1.16.apk",
+  "sha256": "87ce2b381e088b7231c34051a886947e6d5896453090fe4e0450b2d67f4d0bc3",
+  "notes": "Nowy prosty Start z towarzyszem, który rośnie dzięki zadaniom; spiżarka i karmienie; więcej rzeczy w Sklepiku"
 }
