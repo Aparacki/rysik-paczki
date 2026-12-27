@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.19",
-  "url": "rysik-1.19.apk",
-  "sha256": "2384769eb799840ba4d1afc9ad5807a98ff2612be9881620bf47a11a41becf2b",
-  "notes": "Jedna waluta ⭐ i przycisk Przeczytaj mi; matematyka: porównywanie, oś liczbowa, przez dziesiątkę, wyspy liczenia; rytuały towarzysza (śniadanko, dobranoc, niespodzianka); połączone wielkie B i P"
+  "versionCode": 21,
+  "versionName": "1.20",
+  "url": "rysik-1.20.apk",
+  "sha256": "a6b497193cc16011bc27756c1af40cead2d6c08dcab89d1ceba98eacdf1ab0c9",
+  "notes": "Rodzic może wyłączyć czytanie przy dotyku (Przeczytaj mi zostaje)"
 }
