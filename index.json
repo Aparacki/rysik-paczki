@@ -5,89 +5,89 @@
       "id": "animals",
       "name": "Animals",
       "emoji": "🐶",
-      "version": 1,
-      "url": "animals-v1.zip",
-      "sizeBytes": 161060,
+      "version": 2,
+      "url": "animals-v2.zip",
+      "sizeBytes": 158040,
       "tasks": 16,
       "description": "Zwierzęta po angielsku",
-      "contentHash": "ff3259a97ed72837"
+      "contentHash": "7f04418fb54bb97c"
     },
     {
       "id": "colours",
       "name": "Colours",
       "emoji": "🎨",
-      "version": 1,
-      "url": "colours-v1.zip",
-      "sizeBytes": 169283,
+      "version": 2,
+      "url": "colours-v2.zip",
+      "sizeBytes": 163746,
       "tasks": 16,
       "description": "Kolory po angielsku",
-      "contentHash": "4bbb8529bd655d71"
+      "contentHash": "c0a4f89bcaea1790"
     },
     {
       "id": "family-and-me",
       "name": "Family & me",
       "emoji": "👨‍👩‍👧",
-      "version": 1,
-      "url": "family-and-me-v1.zip",
-      "sizeBytes": 156269,
+      "version": 2,
+      "url": "family-and-me-v2.zip",
+      "sizeBytes": 150810,
       "tasks": 16,
       "description": "Rodzina i ja po angielsku",
-      "contentHash": "6f40bd7d545c3f78"
+      "contentHash": "5e424d4bcc543976"
     },
     {
       "id": "food",
       "name": "Food",
       "emoji": "🍎",
-      "version": 1,
-      "url": "food-v1.zip",
-      "sizeBytes": 179880,
+      "version": 2,
+      "url": "food-v2.zip",
+      "sizeBytes": 175908,
       "tasks": 17,
       "description": "Jedzenie po angielsku",
-      "contentHash": "cc9bfeb94d6bcb72"
+      "contentHash": "d6df3fa3cc698ada"
     },
     {
       "id": "numbers-1-10",
       "name": "Numbers 1-10",
       "emoji": "🔢",
-      "version": 1,
-      "url": "numbers-1-10-v1.zip",
-      "sizeBytes": 166589,
+      "version": 2,
+      "url": "numbers-1-10-v2.zip",
+      "sizeBytes": 155344,
       "tasks": 16,
       "description": "Liczby od 1 do 10 po angielsku",
-      "contentHash": "f7bd7a7e39aedcf7"
+      "contentHash": "0e1abdfcd6cbcebd"
     },
     {
       "id": "smieszne-zdania",
       "name": "Śmieszne zdania",
       "emoji": "🤪",
-      "version": 2,
-      "url": "smieszne-zdania-v2.zip",
-      "sizeBytes": 294817,
+      "version": 3,
+      "url": "smieszne-zdania-v3.zip",
+      "sizeBytes": 276709,
       "tasks": 15,
       "description": "Zabawne zdania do pisania i czytania",
-      "contentHash": "f73e2087ea26a2d8"
+      "contentHash": "fe06a268cea66021"
     },
     {
       "id": "toys-and-school",
       "name": "Toys & school",
       "emoji": "🧸",
-      "version": 1,
-      "url": "toys-and-school-v1.zip",
-      "sizeBytes": 170702,
+      "version": 2,
+      "url": "toys-and-school-v2.zip",
+      "sizeBytes": 168016,
       "tasks": 17,
       "description": "Zabawki i szkoła po angielsku",
-      "contentHash": "10a7865720970197"
+      "contentHash": "93ba9d315d1e8646"
     },
     {
       "id": "zwierzaki",
       "name": "O zwierzakach",
       "emoji": "🐾",
-      "version": 2,
-      "url": "zwierzaki-v2.zip",
-      "sizeBytes": 227671,
+      "version": 3,
+      "url": "zwierzaki-v3.zip",
+      "sizeBytes": 211755,
       "tasks": 15,
       "description": "Wyrazy i zdania o zwierzętach",
-      "contentHash": "010feefa10343544"
+      "contentHash": "ca53ed06a69f9110"
     }
   ]
 }
